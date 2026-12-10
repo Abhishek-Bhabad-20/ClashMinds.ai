@@ -1,0 +1,9 @@
+*.local
+*.log
+*.env
+config.prod.yml
+vite.config.ts.timestamp-*.mjs
+node_modules/
+*.exe
+*.zip
+backend/.temp/
